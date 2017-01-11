@@ -1,5 +1,4 @@
-From the moment this mod is loaded, a folder ``evilcraft`` will be created in the configuration folder.
-You can place any ``*.xml`` inside this folder. You can choose your own folder hierarchy inside this folder, so ``evilcraft/folder1/folder2/recipes.xml`` will also be loaded.
+You can place any ``*.xml`` inside the folder ``evilcraft`` in the configuration folder. You can choose your own folder hierarchy inside this folder, so ``evilcraft/folder1/folder2/recipes.xml`` will also be loaded.
 
 This system suppport different types of recipes, below you can find a list together with an example file.
 * [Shaped crafting](https://github.com/CyclopsMC/EvilCraft/tree/master-1.9/src/main/resources/assets/evilcraft/recipes/shaped.xml)
