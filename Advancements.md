@@ -22,6 +22,27 @@ Example:
 }
 ```
 
+## Distort
+
+* JSON Key: `evilcraft:distort`
+* JSON Value: `entity`, `min_entities`
+* Trigger: When a player uses a Mace of Distortion
+Example: 
+```
+{
+...
+  "criteria": {
+    "criteria_0": {
+      "trigger": "evilcraft:distort",
+        "min_entities": 10,
+        "entity": {
+          "type": "minecraft:player"
+        }
+    }
+  }
+}
+```
+
 ## Fart
 
 * JSON Key: `evilcraft:fart`
