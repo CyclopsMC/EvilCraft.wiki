@@ -1,7 +1,7 @@
 As of version 1.10.2-0.10.23/1.11.2-0.10.25, this mod has out-of-the-box MineTweaker support for adding and removing Blood Infuser and Environmental Accumulator recipes.
 Below you can find several examples showing all the functionality for handling the recipe registries.
 
-```
+```javascript
 // BloodInfuser
 // inputStack, inputFluid, tier, outputStack, duration, xp
 mods.evilcraft.BloodInfuser.addRecipe(<minecraft:melon>, <liquid:evilcraftblood> * 100, 0, <minecraft:stick>, 10, 10);
